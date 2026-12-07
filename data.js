@@ -8,10 +8,10 @@ window.SITE = {
   github: "https://github.com/Shreyanshi123",
 
   // Words that rotate in the hero line: "I build ..."
-  phrases: ["backend APIs", "search systems", "RAG applications", "document pipelines"],
+  phrases: ["backend APIs", "search systems", "RAG applications", "document pipelines", "AI trading agents"],
 
   // Skills shown in the scrolling strip under the hero
-  marquee: ["Python", "TypeScript", "Node.js", ".NET", "FastAPI", "LangChain", "RAG", "Embeddings", "Elasticsearch", "ChromaDB", "PostgreSQL", "Azure AD", "Docker", "React", "Next.js", "Angular", "AI systems"],
+  marquee: ["Python", "TypeScript", "Node.js", ".NET", "FastAPI", "LangChain", "LangGraph", "RAG", "Embeddings", "Elasticsearch", "ChromaDB", "PostgreSQL", "Azure AD", "Docker", "React", "Next.js", "Angular", "AI systems"],
 
   experience: [
     {
@@ -64,6 +64,25 @@ window.SITE = {
   ],
 
   projects: [
+    {
+      id: "quantmind-ai-trading",
+      name: "QuantMind AI Trading",
+      kind: "Agentic AI trading intelligence platform",
+      when: "Dec 2026",
+      image: "assets/omnimemory.webp",
+      alt: "AI-powered trading analysis and market intelligence visual",
+      filters: ["AI", "Backend", "Full-stack"],
+      summary: "A multi-agent trading platform that combines market data, quantitative analysis, RAG, and LLM reasoning to produce structured investment decisions.",
+      points: [
+        "Built a LangGraph multi-agent workflow for orchestrating market analysis and generating validated JSON trading decisions.",
+        "Integrated yFinance and quantitative tools for price history, technical analysis, market scanning, and basket-level analysis.",
+        "Developed FastAPI services with SQLite ledger storage and ChromaDB-powered retrieval for context-aware market intelligence.",
+        "Added a separate frontend submodule and CLI entry point for querying market symbols and running complete agent workflows."
+      ],
+      tags: ["Python", "FastAPI", "LangGraph", "LangChain", "ChromaDB", "RAG", "yFinance", "SQLite"],
+      skills: ["Python", "FastAPI", "LangGraph", "LangChain", "ChromaDB", "RAG", "Agentic workflows", "LLMs", "REST APIs", "SQLAlchemy", "Vector search", "Data analysis"],
+      repo: "https://github.com/Shreyanshi123/AI-Trading"
+    },
     {
       id: "recruit-ai",
       name: "RecruitAI",
@@ -159,8 +178,8 @@ window.SITE = {
     { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "C#", "SQL"] },
     { name: "Backend", items: ["FastAPI", "Node.js", "NestJS", "Express.js", ".NET", "REST APIs", "Microservices", "API design", "Authentication", "Azure AD"] },
     { name: "AI and LLM", items: ["LLMs", "RAG", "Embeddings", "Vector search", "Prompt engineering", "Agentic workflows", "AI evaluation", "LangChain", "LangGraph", "LlamaIndex", "Hugging Face", "Groq"] },
-    { name: "Data and search", items: ["Elasticsearch", "PostgreSQL", "pgvector", "ChromaDB", "MongoDB", "Redis", "SQLAlchemy"] },
+    { name: "Data and search", items: ["Elasticsearch", "PostgreSQL", "pgvector", "ChromaDB", "MongoDB", "Redis", "SQLAlchemy", "Data analysis", "SQLite"] },
     { name: "Frontend", items: ["React", "Next.js", "Angular", "Streamlit"] },
-    { name: "Tools", items: ["Git", "GitHub", "Docker", "Postman", "Swagger", "Jira", "Azure DevOps", "Linux", "RabbitMQ"] }
+    { name: "Tools", items: ["Git", "GitHub", "Docker", "Postman", "Swagger", "Jira", "Azure DevOps", "Linux", "RabbitMQ", "yFinance"] }
   ]
 };
