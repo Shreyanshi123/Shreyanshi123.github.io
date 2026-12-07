@@ -7,11 +7,9 @@ window.SITE = {
   linkedin: "https://www.linkedin.com/in/shreyanshi-mishra-151508224/",
   github: "https://github.com/Shreyanshi123",
 
-  // Words that rotate in the hero line: "I build ..."
   phrases: ["backend APIs", "search systems", "RAG applications", "document pipelines", "AI trading agents"],
 
-  // Skills shown in the scrolling strip under the hero
-  marquee: ["Python", "TypeScript", "Node.js", ".NET", "FastAPI", "LangChain", "LangGraph", "RAG", "Embeddings", "Elasticsearch", "ChromaDB", "PostgreSQL", "Azure AD", "Docker", "React", "Next.js", "Angular", "AI systems"],
+  marquee: ["Python", "TypeScript", "Node.js", ".NET", "FastAPI", "LangChain", "LangGraph", "RAG", "Embeddings", "Elasticsearch", "ChromaDB", "PostgreSQL", "Azure AD", "Docker", "React", "Next.js", "Angular", "AI systems", "yFinance"],
 
   experience: [
     {
@@ -54,10 +52,7 @@ window.SITE = {
       when: "2021 to 2025",
       ref: "B.E. at Chandigarh University",
       summary: "Four years of Computer Science Engineering at Chandigarh University in Kharar, Punjab.",
-      points: [
-        "Bachelor of Engineering in Computer Science Engineering.",
-        "CGPA: 8.37/10."
-      ],
+      points: ["Bachelor of Engineering in Computer Science Engineering.", "CGPA: 8.37/10."],
       tags: [],
       skills: []
     }
@@ -80,7 +75,7 @@ window.SITE = {
         "Added a separate frontend submodule and CLI entry point for querying market symbols and running complete agent workflows."
       ],
       tags: ["Python", "FastAPI", "LangGraph", "LangChain", "ChromaDB", "RAG", "yFinance", "SQLite"],
-      skills: ["Python", "FastAPI", "LangGraph", "LangChain", "ChromaDB", "RAG", "Agentic workflows", "LLMs", "REST APIs", "SQLAlchemy", "Vector search", "Data analysis"],
+      skills: ["Python", "FastAPI", "LangGraph", "LangChain", "ChromaDB", "RAG", "Agentic workflows", "LLMs", "REST APIs", "SQLAlchemy", "Vector search", "SQLite", "yFinance"],
       repo: "https://github.com/Shreyanshi123/AI-Trading"
     },
     {
@@ -178,8 +173,8 @@ window.SITE = {
     { name: "Languages", items: ["Python", "TypeScript", "JavaScript", "C#", "SQL"] },
     { name: "Backend", items: ["FastAPI", "Node.js", "NestJS", "Express.js", ".NET", "REST APIs", "Microservices", "API design", "Authentication", "Azure AD"] },
     { name: "AI and LLM", items: ["LLMs", "RAG", "Embeddings", "Vector search", "Prompt engineering", "Agentic workflows", "AI evaluation", "LangChain", "LangGraph", "LlamaIndex", "Hugging Face", "Groq"] },
-    { name: "Data and search", items: ["Elasticsearch", "PostgreSQL", "pgvector", "ChromaDB", "MongoDB", "Redis", "SQLAlchemy", "Data analysis", "SQLite"] },
+    { name: "Data and search", items: ["Elasticsearch", "PostgreSQL", "pgvector", "ChromaDB", "MongoDB", "Redis", "SQLAlchemy", "Data analysis", "SQLite", "yFinance"] },
     { name: "Frontend", items: ["React", "Next.js", "Angular", "Streamlit"] },
-    { name: "Tools", items: ["Git", "GitHub", "Docker", "Postman", "Swagger", "Jira", "Azure DevOps", "Linux", "RabbitMQ", "yFinance"] }
+    { name: "Tools", items: ["Git", "GitHub", "Docker", "Postman", "Swagger", "Jira", "Azure DevOps", "Linux", "RabbitMQ"] }
   ]
 };
